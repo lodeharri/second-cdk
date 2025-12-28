@@ -56,3 +56,5 @@ command.
  * `cdk docs`        open CDK documentation
 
 Enjoy!
+
+some envs were added to run this app in prod and use kinesis firehose use cdk deploy -c env=prod
